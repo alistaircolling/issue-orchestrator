@@ -25,7 +25,7 @@ The 2 important metrics are:
 goal is to be as economical as possible without compromising on the code quality delivered.
 https://pi.dev/packages/pi-subagents
 
-3. ease of setup / configuration / maintenance / extensibility (once we get the basics working)
+3. keep it simple: ease of setup / configuration / maintenance / extensibility (once we get the basics working)
 
 ## Notes
 - review pi.dev and also available packages that are popular and may be useful
@@ -38,6 +38,15 @@ https://pi.dev/packages/pi-subagents
 - if there is some part of our requirements or architecture for this system that can be improved, please sugget the improvement. 
 - there is a specific repo i want to use this system in initially, consider where the infra / code for this system lives, in that repo? config elsewhere?
 - can we use one agent as an orchestrator? is this a good approach? or do we have multiple agents (or a single one) running on a loop
+
+## Tools
+- use the twitter cli tool to search for the latest and most popular approaches over the last 6 months: `twitter --help` shows the options. example usage: `twitter search "pi agent subagent"`
+- consider who plausible and reliable tweets are (e.g. they seem legit, not clickbait). score 1<100. score must be over 70 for the tweet to be considered valid
+- from twitter results review the related articles linked from tweets where thy exist
+- do web searches as well as research
+- search on github, maybe there are trending repos that can help us. review top starred repos for the last 6 months etc.
+- if you want to use additional tools ask permission
+
 
 
 ## Next steps
