@@ -174,11 +174,11 @@ The proposed architecture above is the *default* answer. For each question, the 
 - Must work with the user's existing Claude Pro and Codex Plus subscriptions; no new paid services without strong justification.
 - raksis-alpha tooling (pnpm, tsc, eslint, vitest, playwright) is the source of truth for what "passes" means. The agent uses these, doesn't replace them.
 - The system must be pause-able and resumable without losing in-progress work.
-- Every PR has at least one Claude review pass before a human looks at it.
+- Every PR has at least one AI review pass before a human looks at it. (Updated 2026-06-06: was "Claude review pass"; research resolved this to Codex self-review via AGENTS.md `## Review guidelines` for Phase 1. See `research.md` Q3.)
 
 ## Success criteria for Phase 1
 
 - User labels 5 well-formed issues `agent-ready`, starts the system, and walks away.
-- ≥4 of 5 land as PRs that pass deterministic gates and a clean Claude review without human intervention until merge time.
+- ≥4 of 5 land as PRs that pass deterministic gates and a clean AI review without human intervention until merge time.
 - Human merge takes <5 min per PR on average (review quality is high enough).
 - Total token spend stays inside one billing window for the 5-issue batch.
